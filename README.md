@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Nandakishore (nandu8055)</h1>
-<h3 align="center">Full Stack, Python &amp; Flutter Developer • Creator of RumbleLink</h3>
 
 ---
 
